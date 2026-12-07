@@ -66,3 +66,7 @@ Python 侧智能体接口，README 提供与底层 RoyaleSim 共同使用的对�
 - 区分 `RoyaleGym`（环境与入口）、`RoyaleSim`（自建规则模拟）、`RoyaleLearn`（训练）、`RoyaleImitate`（模仿）、`RoyaleViser`（可视化）、`RoyaleBot`（设备部署）；不得将独立模拟结果视为官方原生战斗引擎逐 Tick 一致性证明。
 
 **核对依据**：[上游 README](https://github.com/RoyaleGym/RoyaleGym/blob/main/README.md)；本次仅补充官方入口与文档级接口事实，维持 R1 / author-documented，不增加项目 ID 或实现关联。
+
+## 2026-12-07 复查：17.456 观察词表迁移
+
+[12 月 5 日固定提交](https://github.com/RoyaleGym/RoyaleGym/commit/e9cb33684ee325e330b7ebd26115b3f6ac19d389) 的 CHANGELOG、obs.py 和 test_unit_ids.py diff 表明：RoyaleSim 0.1.67 在 17.456 表增加两种觉醒樵夫单位，造成未固定的后续 unit ID 顺移；buff 分组也变化。旧 unit_names/buff_names pin 被拒绝，需追加新名字；固定 pin 原有 ID 不移动，但普通 Rage 的观测语义改变。旧版快照四张表均不兼容，不能仅凭观测 shape 相等复用模型。另有 [狂暴/减速效果族修订](https://github.com/RoyaleGym/RoyaleGym/commit/99664a082c51174284f1d6426eec89aecd869b63)，包括觉醒野蛮人狂暴和英雄冰法叠加减速。应固定环境、词表、buff ID、观测摘要与模型契约。未运行测试，维持 R1。
