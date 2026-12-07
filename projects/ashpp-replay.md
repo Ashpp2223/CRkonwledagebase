@@ -38,3 +38,11 @@ Tauri + React 复盘器，带原生渲染、分支节点、原生进程内快照
 **可迁移的版本契约**：存档绑定 APK/`libg`、适配器、内容与协议等身份；跨规则版本拒绝按原局继续；原生快照句柄只在同一进程/局面有效，重启靠初始配置、固定 seed 与动作日志重放。不同版本的塔兵 ID 命名空间、手牌槽含义、Tick/动作边界和画面坐标须通过适配与验收逐项转换，而非只替换函数地址。
 
 原项目文件格式继续使用 `cr-native-replay.v2`，但这**不表示**不同规则版本的存档可相互当作同一局面载入。此次复查不改变既有项目×能力 R 等级。
+
+## 2026-12-07 补查：11 月 11 日 Clashback 国际服适配
+
+[固定提交 45fbab6](https://github.com/Ashpp2223/clashroyalereplay/commit/45fbab62f56494d23035d2f85414275dc474af6a) 加入第三个配置 `clashback-160635001`（内容 16.635.8，协议 clashback-recorder.v1）。[engine_adapter.py](https://github.com/Ashpp2223/clashroyalereplay/blob/45fbab62f56494d23035d2f85414275dc474af6a/bridge/engine_adapter.py) 在 legacy、cn-38.4.5 与 Clashback 间选择运行时；[clashbackEngineProfile.json](https://github.com/Ashpp2223/clashroyalereplay/blob/45fbab62f56494d23035d2f85414275dc474af6a/src/data/clashbackEngineProfile.json) 固定上游提交、APK/libg/probe/runtime 摘要及画面裁剪身份。此 Windows 复盘器适配使用专用 Android guest，不应误写为 Clashback 的 macOS/Rosetta 无模拟器宿主。
+
+- [clashback_engine.py](https://github.com/Ashpp2223/clashroyalereplay/blob/45fbab62f56494d23035d2f85414275dc474af6a/bridge/clashback_engine.py) 每局复用只读连续帧通道，仅传输变化画面；test_clashback_frames.py 包含无需 Android guest 的帧新鲜度、生命周期及启动重试测试。
+- server.py 与 test_server.py 防止已失效的旧战斗帧请求暂停新战斗；上游 README 报告修复暂停 Tick 漂移。旧 Clashback 控制版本存档重放核对后另存升级副本并保留原件。
+- 原生画面流和战斗状态快照属于不同契约。核对了上述提交 diff，未运行本机验收，不提升成熟度。
