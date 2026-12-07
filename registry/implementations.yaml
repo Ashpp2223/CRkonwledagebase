@@ -185,9 +185,9 @@ implementations:
     reuse_level: R1
     verification: author-documented
     integration: unverified
-    claim: "可确定性运行的模拟器及策略训练"
-    limits: "独立模拟准确性必须按机制验证"
-    evidence: https://github.com/hastylmao/Hasty-CR
+    claim: "原生 headless 引擎驱动的回放模仿、league PPO（作者描述）"
+    limits: "引擎、权重、回放未随仓库提供；未独立运行"
+    evidence: https://github.com/hastylmao/Hasty-CR/blob/f9a0c4c03c9a5485d740f2bf3f19e54e6245bba7/README.md
   - id: agent-environment--royalefish
     capability: agent-environment
     project: royalefish
@@ -269,9 +269,9 @@ implementations:
     reuse_level: R1
     verification: author-documented
     integration: unverified
-    claim: "整数确定性机制实现、机制探针与大量测试"
-    limits: "仍须验证与目标原生版本的逐项一致性"
-    evidence: https://github.com/hastylmao/Hasty-CR
+    claim: "历史：整数确定性机制实现、机制探针与测试"
+    limits: "2026-11-24 主线移除旧模拟器；仅历史提交，不推荐当前集成"
+    evidence: https://github.com/hastylmao/Hasty-CR/tree/ac4ef71194167e97f34550fc91c026b6d707a0cd
   - id: rules-simulation--royalesim
     capability: rules-simulation
     project: royalesim
@@ -426,9 +426,9 @@ implementations:
     reuse_level: R1
     verification: author-documented
     integration: unverified
-    claim: "大量机制回归及已知失败案例"
-    limits: "尚未经中台独立集成验证，需固定游戏/数据/运行环境及相关许可证"
-    evidence: https://github.com/hastylmao/Hasty-CR
+    claim: "历史：机制回归及已知失败案例"
+    limits: "2026-11-24 主线移除旧校准代码；仅历史参考，未独立验证"
+    evidence: https://github.com/hastylmao/Hasty-CR/tree/ac4ef71194167e97f34550fc91c026b6d707a0cd
   - id: simulator-validation--crsim-agent-larkindaniel
     capability: simulator-validation
     project: crsim-agent-larkindaniel
