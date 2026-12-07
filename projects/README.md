@@ -5,7 +5,7 @@
 | 项目 | 上游 |
 | --- | --- |
 | [FirstLight CR](firstlight-cr.md) | [Jaasssoooonnnnn/FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
-| [Jason Clash Royale Battle Engine](jason-battle-engine.md) | [Jason-XII/clash-royale-battle-engine](https://github.com/Jason-XII/clash-royale-battle-engine) |
+| [Daybreak CR（原 Clash Royale Battle Engine）](jason-battle-engine.md) | [Jason-XII/daybreak-cr](https://github.com/Jason-XII/daybreak-cr) |
 | [Jason Clash Royale Simulator](jason-simulator.md) | [Jason-XII/clash-royale-simulator](https://github.com/Jason-XII/clash-royale-simulator) |
 | [Clash Royale Replay Studio](replay-studio.md) | [ak1NaN/ClashRoyale-replay-studio](https://github.com/ak1NaN/ClashRoyale-replay-studio) |
 | [Clashback](clashback.md) | [ak1NaN/Clashback](https://github.com/ak1NaN/Clashback) |
@@ -160,3 +160,24 @@
 - [RoyaleAPI Assets](cr-api-assets.md) — [RoyaleAPI/cr-api-assets](https://github.com/RoyaleAPI/cr-api-assets)
 
 重点排除：DiffuPlan、TRACE、aboufama/clash-game 属其他领域；vegetableleaf/KataCR 与 max-miller1204/KataCR 的 README 与 wty-yy/KataCR 同源，暂不独立登记。Jason-XII/daybreak-cr 已在上一轮新增。其他作者仓库已做名称级遍历，非所有仓库都已源码审计。
+
+## 2026-12-07：全注册表上游提交复查
+
+以 registry/projects.yaml 的 57 个唯一仓库为范围，查询默认分支最近提交。52 个返回提交，5 个未获得提交记录；其中 14 个最近提交在 11 月 13 日及之后（含当天），38 个早于该日期。此为提交头筛查，不是完整分支/Release/源码普查。
+
+| 项目 | 本轮变化及固定证据 |
+| --- | --- |
+| [Hasty-CR](hasty-cr.md) | 11-24 移除自研模拟器/视觉/校准代码；旧实现改为历史参考，当前原生训练和 shadow search 仍依赖外部引擎 |
+| [crforge](crforge.md) | 17.456.261209，59,029 场覆盖语料，作者报告 5 场差异 |
+| [RoyaleSim](royalesim.md) | 0.1.67，17.456、观测扩展、旧存档不兼容、武僧击退和地震隐藏区域 |
+| [RoyaleGym](royalegym.md) | unit/buff 词表迁移与观测兼容性 |
+| [RoyaleLearn](royale-learn.md) / [RoyaleImitate](royale-imitate.md) | 0.5.27 / 0.2.18，多 rank 更新与模仿正则；真实多 GPU 路径仍未验证 |
+| [RoyaleFish](royalefish.md) | v3634、1.5 秒延迟、ghost review |
+| [ClashRoyaleEnv](itzik-clashenv.md) | 塔等级调整 API 与归一化限制 |
+| [BuildABot](build-a-bot.md) | 对手卡组置信推断与塔血 OCR |
+| [Elixir MCP](elixir-mcp.md) / [Discord](elixir-mcp-discord.md) | 战周聚合时间边界及文档 |
+| [皇室战争复盘器](ashpp-replay.md) | 补记 11-11 Clashback 国际服配置、帧流和战斗生命周期修复（早于本轮日期窗口） |
+
+三项无实质技术变化的最近提交：ClashAI [d0bf729](https://github.com/vegetableleaf/ClashAI/commit/d0bf72928e788a69e9b249e945da7d1f4f502501) 仅删除赞助段落；Elixir MCP Collector [69f5cc8](https://github.com/jthingelstad/elixir-mcp-collector/commit/69f5cc8723bfbfab5ab6ff28759e09c669f1e8f5) 与 CR Agent API Docs [36761eb](https://github.com/jthingelstad/cr-agent-api-docs/commit/36761eb9ab83724dfca6df71285b1e635e0ac05c) 最近提交为 CI 依赖升级，未据此改写能力。
+
+未取得提交记录：Clashback、Tencent Overlay、Tencent Model Harness、Clapha Engine（404，不能判断删除或私有）；Replay Studio（查询工具返回异常）。保留已有固定证据，不把不可访问视为停止维护。未逐一查询各分支、Release 或完整提交区间。未运行 validate.py / validate_skills.py；不宣称 CI 通过。项目和关联 ID 均未增删，Hasty-CR 两项历史关联保留原 R1 并标明失效边界。
