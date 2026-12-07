@@ -44,3 +44,7 @@ C++17确定性模拟器、独立深拷贝分支、搜索教师、PPO训练及浏
 - [固定 TODO](https://github.com/itzik123/ClashRoyaleAi/blob/53a6ef7d029c29f4451bff148b0aba4991b7c7a1/docs/TODO.md) 将真实 Android 物理手机采集/触控列为未启动的 P0；目前实时路径依赖 Windows/BlueStacks，仍需完成带教师策略的模拟器 dry run、设备分辨率重新校准及延迟验证。
 
 这些变更不改变现有 `snapshot-recovery` / `lookahead-planning` / `rules-simulation` / `agent-environment` 的 R 评级。跨机器对比应固定 C++ 标准库、编译选项和种子派发方式，待统一算法实际进入引擎后重建黄金样本。
+
+## 2026-12-07 复查：塔数值独立配置
+
+[11 月 19 日 #14](https://github.com/itzik123/ClashRoyaleAi/commit/ec28641b59e08967dca6b9b8c86d10f2f391182e) 增加 `set_tower_stats(team, slot, max_hp, damage, cooldown_ticks)`；C++ GameManager/Tower 实现保留 HP 比例（四舍五入且存活塔至少 1 HP），满血国王塔仍保持休眠，拒绝已摧毁/不存在的塔及非法数值。Python binding 明确观测仍以 MAX_BUILDING_HP=4008 归一化，超出可得到大于 1 的观测并影响奖励；适合回放数值对照，训练前需修订观测/奖励契约。核查了 bindings.cpp、Tower.h 与 test_tower_stats.cpp diff，未运行。现有 R 等级不变。
