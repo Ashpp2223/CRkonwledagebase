@@ -68,3 +68,13 @@ Rust 独立战斗引擎；README 描述整数 Tick 仿真及 Python 调用（Bat
 - **证据限制**：`evo_giant.rs` 首段明言 `Read off the table, not measured (no 16.635 capture holds the form)`；这些规则是表驱动实现与内部单测定义，不能宣称已经以觉醒巨人的真实原生录像逐 Tick 校准。其比较对象 [crforge](crforge.md) 提供一个实际参考用例的 `diagnostic_match` 作者报告，证据强度不同。
 
 此轮阅读了指定测试文件和日志，但没有执行该版本的 Cargo、下载原版回放或重新审计 `simulator-validation--royalesim` 既有 R2 接口；评级作用域保持 2026-10-15 原审查内容不变。具体技术与复验条件见 [16.635 与觉醒巨人研究笔记](../research/knowledge-notes/cr-16635-evo-giant-parity-2026-11-10.md)。
+
+## 2026-12-07 复查：0.1.67、17.456 与观测/快照契约
+
+[0.1.67 CHANGELOG（2026-12-04）](https://github.com/RoyaleGym/RoyaleSim/blob/360577b173089067ce4d968238b14e166301e312/CHANGELOG.md)：17.456 客户端卡表跟进 17.456.261209 内容，新增觉醒樵夫及其幽灵类型、分离 Barbarian King 专属狂暴与普通狂暴的 buff ID。0.1.66 及更早的旧快照不能直接在 0.1.67 恢复（四套卡表的校验数据均变化）；需固定引擎、卡表和词表摘要。
+
+- 0.1.66 的 `Battle.progress_json()` 提供投射物、法术、单位的进行中信息；0.1.67 增加无独立法术对象的区域、投射物父 UID/跳数及英雄巨人抛掷落点等。修复英雄投石巨人围攻、英雄法师腾空状态的存档加载。观测数据不是完整快照。
+- [地震隐藏区域修正](https://github.com/RoyaleGym/RoyaleSim/commit/a2d7ec49e4dece5fc92ca5b00025b7236d488bd8)：16.402/16.635 的隐藏目标区域仍进入状态、哈希和存档，但不再出现在 `state_json/progress_json` 的法术列表；修正区域寿命及独立 HitSpeedOffset。核对了 spell.rs、state.rs、py.rs 与测试 diff；上游测试明确没有隐藏 Tesla 的真实捕获。
+- [武僧击退规则](https://github.com/RoyaleGym/RoyaleSim/commit/360577b173089067ce4d968238b14e166301e312)：16.635/17.456 的 ShieldBoostMonk buff 阻止普通击退，PushbackAll 可绕过；觉醒攻城槌保留伤害但不推动反射中的武僧。15.535/16.402 原始表也有该标志，提交中的旧生成表未更新，模拟仍存在偏差。该规则为表推导与测试，非原生轨迹实测。
+
+本次核查发布日志及指定 diff，未运行测试，不改变既有 R2 审计范围。
