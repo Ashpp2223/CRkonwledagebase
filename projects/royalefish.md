@@ -51,3 +51,7 @@ license: Apache-2.0
 **能力边界**：已对训练流水线登记限定范围 R2 静态审查；原生引擎、分支快照、对局保真与性能未验收。
 
 [智能体环境](../capabilities/agent-environment/README.md) · [原生战斗驱动](../capabilities/battle-control/README.md) · [状态快照与恢复](../capabilities/snapshot-recovery/README.md)
+
+## 2026-12-07 复查：Minion Giant 2.8 Lightning v3634
+
+[11 月 26 日发布提交](https://github.com/fabiospalla9-tech/RoyaleFish/commit/db4bb5f6e678ea9cac0a88ed18511d6702c652aa) 增加 Minion Giant 2.8 Lightning v3634 基线，采用 1.5 秒动作延迟、ghost review 与 RL；[11 月 24 日已知问题记录](https://github.com/fabiospalla9-tech/RoyaleFish/commit/3cf6b405d1d80c004222e447d60239b09e676fbd) 专门对照无延迟与 1.5 秒延迟。发布 README 对比包括 300 个未见 meta-deck ghost 的防守评分（1 代表无伤害），并保留皇家野猪第二胜利条件和魔法弓箭手弱点。不同测试协议不直接混比，延迟实验应固定引擎、动作节拍、对手和评价指标。此轮核对发布 diff，不把新模型指标外推为真人天梯胜率，也不扩展旧训练流水线 R2 范围。
