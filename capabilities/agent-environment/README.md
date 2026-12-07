@@ -27,7 +27,7 @@ last_reviewed: null
 | [FirstLight CR](../../projects/firstlight-cr.md) | R1 · author-documented | 原生环境、模仿学习、PPO、自博弈、策略服务 | 模型与环境使用特定 Observation/Action 契约 | [来源](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
 | [Jason Clash Royale Battle Engine](../../projects/jason-battle-engine.md) | R1 · author-documented | 离线对局与模仿/PPO 训练流水线 | 依赖原生游戏数据及外部模拟环境 | [来源](https://github.com/Jason-XII/clash-royale-battle-engine) |
 | [Jason Clash Royale Simulator](../../projects/jason-simulator.md) | R1 · author-documented | 独立模拟器和强化学习环境 | 卡牌覆盖不完整 | [来源](https://github.com/Jason-XII/clash-royale-simulator) |
-| [Hasty-CR](../../projects/hasty-cr.md) | R1 · author-documented | 可确定性运行的模拟器及策略训练 | 独立模拟准确性必须按机制验证 | [来源](https://github.com/hastylmao/Hasty-CR) |
+| [Hasty-CR](../../projects/hasty-cr.md) | R1 · author-documented | 原生 headless 引擎驱动的回放模仿与 league PPO | 引擎、权重、回放未提供；未独立运行 | [来源](https://github.com/hastylmao/Hasty-CR/blob/f9a0c4c03c9a5485d740f2bf3f19e54e6245bba7/README.md) |
 | [RoyaleFish](../../projects/royalefish.md) | R2 · source-inspected（训练流水线） | 原生引擎离线自博弈、PPO 与公开模型基线 | 需外部引擎和 V4 框架；未运行验证；[审计](../../docs/source-audits/royalefish-2026-11-12.md) | [来源](https://github.com/fabiospalla9-tech/RoyaleFish) |
 | [RoyaleGym](../../projects/royalegym.md) | R1 · author-documented | Gymnasium/PettingZoo 风格环境与评测 | 需与 RoyaleSim 版本配套 | [来源](https://github.com/RoyaleGym/RoyaleGym) |
 | [RoyaleSim](../../projects/royalesim.md) | R1 · author-documented | Rust 底层战斗引擎与 Python API | 只是引擎，不等于完整训练工具链 | [来源](https://github.com/RoyaleGym/RoyaleSim) |
