@@ -17,7 +17,7 @@ last_reviewed: null
 | --- | --- | --- |
 | [royalesim](../../projects/royalesim.md) | 真实对局差分、单位时序和误差校准；指定接口有固定源码审查 | R2（仅指定接口，详见下文） |
 | [crforge](../../projects/crforge.md) | 16.635.3/16.635.8 参考回放无容差逐 Tick 比对、首差异定位及覆盖集评分；固定源码接口已检查 | R2（限差分接口；[审计](../../docs/source-audits/crforge-16635-parity-2026-11-10.md)） |
-| [hasty-cr](../../projects/hasty-cr.md) | 大量机制回归及已知失败案例 | R1（以作者资料为主） |
+| [hasty-cr](../../projects/hasty-cr.md) | 历史机制回归与失败案例；2026-11-24 主线移除旧校准代码 | R1（仅历史作者资料） |
 | [crsim-agent-larkindaniel](../../projects/crsim-agent-larkindaniel.md) | 信息泄露测试、模拟偏差、PPO 可复现实验 | R1（以作者资料为主） |
 | [itzik-clashenv](../../projects/itzik-clashenv.md) | 快照隔离、随机一致性、卡牌行为测试 | R1（以作者资料为主） |
 | [jason-simulator](../../projects/jason-simulator.md) | 寻路、攻击和卡牌规则验证参照 | R1（以作者资料为主） |
