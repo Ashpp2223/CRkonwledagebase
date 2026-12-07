@@ -51,3 +51,12 @@ Java 21 独立战斗模拟器：核心将一局拆为每 50 ms 一个整数 Tick
 - [2026-11-10 #863](https://github.com/voonhous/crforge/commit/d3ae65de1e7cf3c8ecff58185d4269e52c9ab3df)：记录 Google Play 客户端 `16.635.10` 与数据 `16.635.8`；作者仍以 `16.635.1` 规则为基准，未确认旧客户端能否继续登录、数据通过包内还是热更新取得，故**不能凭文档变更推断新版客户端已重新完成行为校准**。
 
 以上为公开提交级别跟踪；既有 `simulator-validation--crforge` R2 审计只覆盖前文固定代码的比较接口，未为本节新增功能升级评级。
+
+## 2026-12-07 复查：17.456 客户端及新版覆盖数据
+
+- [12 月 3 日 #942](https://github.com/voonhous/crforge/commit/842ff3e2b5492a4f600a61afc7cc44c1059583e0)：客户端 17.456.261206 对应数据升级到 17.456.261209（内容 SHA 前缀 4637f685）；上游报告两套数据的 1,170/1,170 参考场景 diagnostic_match，数据版本不能与客户端版本混同。
+- [12 月 4 日 #945](https://github.com/voonhous/crforge/commit/7ca718a43757f2a6afddf69fcd02965c37fb0bcf)：同 Tick 给出的本方动作在下一步才进入可见承诺列表，镜像复制之前的牌而非同 Tick 新牌；另有 PlayerCommands 的独立拒绝条件。
+- [12 月 4 日 #944](https://github.com/voonhous/crforge/commit/716c6e3b39c3b12ae1896f715a936d036dd2671c)：修正负数塔等级索引，按稀有度 RelativeLevel 转换。
+- [12 月 5 日 #946](https://github.com/voonhous/crforge/commit/81c05ce30c02180c3a03234ce6f77a3ea40e15cd)：coverage.lock 固定 36fbfb3e2602aa767fc0d81bdec7850fc0d50b4f。作者报告核心 7ca718a4 在 17.456.261209 的 59,029 场覆盖样本中完成匹配 59,024 场（约 99.99%），5 场差异、0 拒绝；另有 17.456.261206 的 51,115 场语料。核对了 coverage.lock 与 conformance 文档 diff。
+
+覆盖成绩仅指指定版本、样本和追踪判据，不代表全状态或所有机制的绝对一致性。未下载数据或运行 Gradle，不扩展原 R2 范围。
