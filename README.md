@@ -2,7 +2,7 @@
 
 **从开发需求出发，查找现有技术、实现接口、验证证据与复用方法，并探索跨项目技术组合。**
 
-> 截至 2026-11-12（目录与关联复核）：**58 个正式项目档案、13 项能力、90 条“项目×能力”关联、7 个跨项目研究专题**。大部分条目属于作者文档级证据（R0/R1），少量单项能力完成固定 Commit 静态源码审查（R2），**没有独立验证的 R3/R4 集成组件**。项目作者并未全部参与维护。
+> 截至 2026-12-07（注册表与上游提交复查）：**57 个正式项目登记、13 项能力、90 条“项目×能力”关联、7 个跨项目研究专题**。大部分条目属于作者文档级证据（R0/R1），少量单项能力完成固定 Commit 静态源码审查（R2），**没有独立验证的 R3/R4 集成组件**。项目作者并未全部参与维护。
 
 ## 从需求开始
 
@@ -95,7 +95,7 @@
 
 ## 2026-11-12：作者仓库全量名称筛查
 
-从注册表得到 30 个不同 GitHub 所有者，枚举各账号公开仓库并对重点候选读取 README，新增 [9 项](projects/README.md)。发现 IMAX9D/cr-native-sandbox 在 registry/projects.yaml 中有两条登记：已移除重复的 `imax-native-sandbox` 注册条目，保留原 `native-sandbox-imax9d` 正式档案；目前为 58 条登记、58 个不同仓库。
+从注册表得到 30 个不同 GitHub 所有者，枚举各账号公开仓库并对重点候选读取 README，新增 [9 项](projects/README.md)。发现 IMAX9D/cr-native-sandbox 在 registry/projects.yaml 中有两条登记：已移除重复的 `imax-native-sandbox` 注册条目，保留原 `native-sandbox-imax9d` 正式档案；当时记为 58 条登记；2026-11-13 Daybreak CR 同仓合并后，2026-12-07 注册表实数为 57 个唯一仓库。
 
 ### 研究修订：FirstLight Zero 回放一致性边界
 
@@ -108,3 +108,15 @@
 ## 全库源码普查（进行中）
 
 [58 项源码审查总账](docs/source-audits/full-repository-audit-tracker-2026-11-12.md)已建立，按 P0（待审）、P1（部分源码）、P2（核心实现及测试/依赖）、P3（独立运行）分别记录。**收录不等于验证**；对未达到 P2 的项目不宣称完成审计。后续逐仓库记录代码文件、缺陷、版本与证据。
+
+## 2026-12-07：上游更新与 17.456 迁移
+
+[全库追踪结果](projects/README.md#2026-12-07全注册表上游提交复查)：注册表 57 个唯一仓库均尝试查询最近提交；52 个返回记录，5 个未取得记录，14 个最近提交在 11 月 13 日及之后。仅对实质变化更新档案，不因文档/CI 变化提高证据等级。
+
+- [crforge](projects/crforge.md)：17.456.261209 覆盖集 59,029 场，作者报告 59,024 匹配、5 差异、0 拒绝。
+- [RoyaleSim](projects/royalesim.md) 0.1.67 / [RoyaleGym](projects/royalegym.md)：新词表、观测进度与旧快照不兼容；固定引擎、卡表、单位/buff 词表及观测摘要后再复用。
+- [Hasty-CR](projects/hasty-cr.md)：11 月 24 日旧模拟器及校准代码从主线移除；同步修正三条实现记录与能力入口，历史证据保留。
+- [RoyaleLearn](projects/royale-learn.md)、[RoyaleImitate](projects/royale-imitate.md)、[RoyaleFish](projects/royalefish.md)：分布式训练、模仿约束及延迟基线；没有独立多 GPU 或模型验证。
+- [皇室战争复盘器](projects/ashpp-replay.md)：补记 11 月 11 日 Clashback 国际服 Windows guest 接入与帧流控制。
+
+本次为提交头筛查及重点日志/diff 复查，不等于完整提交区间、Release、全分支或源码普查；未执行仓库验证脚本，不宣称 CI 已通过。未增加 Project/Capability/Implementation ID 或提高 R 等级。
