@@ -24,7 +24,7 @@ last_reviewed: null
 
 | 来源项目 | 复用成熟度 / 证据 | 公开描述 | 限制 | 原始来源 |
 | --- | --- | --- | --- | --- |
-| [Clash Royale Replay Studio](../../projects/replay-studio.md) | R1 · author-documented | RoyaleAPI HTML 事件导入与原生画面重建 | 缺少种子/秘密初手；不保证完全一致 | [来源](https://github.com/ak1NaN/ClashRoyale-replay-studio) |
+| [Clash Royale Replay Studio](../../projects/replay-studio.md) | R1 · author-documented | RoyaleAPI HTML 事件导入与原生画面重建 | 缺少种子/秘密初手；不保证完全一致 | [历史来源](https://github.com/ak1NaN/replay-studio/blob/a12f0b1b88ee31cb7743e75afb80471336bf0c90/README.md) |
 | [FirstLight CR](../../projects/firstlight-cr.md) | R1 · author-documented | Parquet 对局回放的原生重建和模仿学习数据生成 | 对局复现成功比例为作者报告，不代表所有回放准确 | [来源](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
 | [皇室战争复盘器](../../projects/ashpp-replay.md) | R1 · author-documented | 动作历史、分支节点、从日志恢复局面 | 是交互式复盘/假设分支，不等同于导入真人对局 | [来源](https://github.com/Ashpp2223/clashroyalereplay) |
 | [Jason Clash Royale Battle Engine](../../projects/jason-battle-engine.md) | R1 · author-documented | 重建回放与原生状态缓存研究 | 依赖 FirstLight 与具体游戏版本 | [来源](https://github.com/Jason-XII/clash-royale-battle-engine) |

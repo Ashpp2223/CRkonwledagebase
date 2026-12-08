@@ -1,9 +1,9 @@
 # replay-studio 源码局部审查（2026-11-13）
 
-等级 P1。已枚举默认分支 Git tree（tree SHA: `a12f0b1b88ee31cb7743e75afb80471336bf0c90`），阅读以下源码；尚未冻结 commit 或执行测试。
+等级 P1。2026-12-08 补核：以下两个文件在固定提交 `a12f0b1b88ee31cb7743e75afb80471336bf0c90` 的 blob SHA 与原审查记录一致。未执行测试。
 
-- [app/engine.py](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/HEAD/app/engine.py) — blob `bf9c18d135e343f483d7ba78cccb24fbc36be399`
-- [tests/test_precompute_cache.py](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/HEAD/tests/test_precompute_cache.py) — blob `4205609cbe949905facf478ae26c3c18dbe08901`
+- [app/engine.py](https://github.com/ak1NaN/replay-studio/blob/a12f0b1b88ee31cb7743e75afb80471336bf0c90/app/engine.py) — blob `bf9c18d135e343f483d7ba78cccb24fbc36be399`
+- [tests/test_precompute_cache.py](https://github.com/ak1NaN/replay-studio/blob/a12f0b1b88ee31cb7743e75afb80471336bf0c90/tests/test_precompute_cache.py) — blob `4205609cbe949905facf478ae26c3c18dbe08901`
 
 ## 发现
 

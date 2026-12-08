@@ -24,7 +24,7 @@ last_reviewed: null
 | [FirstLight CR](../../projects/firstlight-cr.md) | `BattleEnvV1.reset/step`、`NativeClashEnv` 控制通道、原生快照 | R1；存在源码接口，但特定环境与完整接入未验证 | [实现](https://github.com/Jaasssoooonnnnn/FirstLight_CR/blob/3ade158c52bf33de3ffcea600ce380946b7de0d8/native_runner/battle_env.py#L362-L381) |
 | [Jason Battle Engine](../../projects/jason-battle-engine.md) | `Engine.reset/step`、`RenderedEngine`，支持 `minimal-transition` | **R2/source-inspected（仅限客户端控制层代码）**；集成未验证，缺整体许可证确认 | [控制实现](https://github.com/Jason-XII/clash-royale-battle-engine/blob/2b3361954c189a8ea508f3f54cf94a56c2e045fc/engine.py#L147-L239) |
 | [Ashpp 复盘器](../../projects/ashpp-replay.md) | `BattleController.reset/step/play_card`，额外验证预期 Tick | R1；产品内部桥接，**不是**第三方公共 API | [实现](https://github.com/Ashpp2223/clashroyalereplay/blob/de46d7ea3831a64565140cdb9d4b947f9fe21916/bridge/controller.py#L126-L239) |
-| [Replay Studio](../../projects/replay-studio.md) | `app/engine.py` 的原生画面控制，导入对局后重建 | R1；面向回放产品，非现成组件包 | [实现](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L63-L126) |
+| [Replay Studio](../../projects/replay-studio.md) | `app/engine.py` 的原生画面控制，导入对局后重建 | R1；面向回放产品，非现成组件包 | [实现](https://github.com/ak1NaN/replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L63-L126) |
 | [Clashback](../../projects/clashback.md) | `CrxEnv.create_match/step/observe/queue_card_at`；构建 `160635001` | **R2/source-inspected（限原生接口源码）**；macOS/Rosetta，未中台运行 | [接口审计](../../docs/source-audits/clashback-160635001-2026-11-10.md) |
 
 > 细粒度评级以 [实现登记](../../registry/implementations.yaml) 为准。**R2 只确认已静态阅读控制入口及其限定条件**，不代表真实运行测试、跨项目 ABI 稳定或允许复制源码。

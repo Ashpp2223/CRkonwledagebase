@@ -10,7 +10,7 @@
 | arronwang01（Arron） | [GitHub](https://github.com/arronwang01) | [clapha-engine](https://github.com/arronwang01/clapha-engine) **非公开**，由 Jason 的公开适配器印证；[cr-collector](https://github.com/arronwang01/cr-collector)；其 battle-engine 是 Jason 的 Fork |
 | IMAX9D | [GitHub](https://github.com/IMAX9D) | [cr-native-sandbox](https://github.com/IMAX9D/cr-native-sandbox)、[cr-native-linux-bionic](https://github.com/IMAX9D/cr-native-linux-bionic)、[r0-elite-training](https://github.com/IMAX9D/r0-elite-training)、[royaleapi-downloader](https://github.com/IMAX9D/royaleapi-downloader) |
 | Jason-XII | [GitHub](https://github.com/Jason-XII) | [Battle Engine](https://github.com/Jason-XII/clash-royale-battle-engine) 的 `clapha.py` / `docs/COLLABORATION.md` 提供与 Arron 的实质协作证据；[Memory Reader](https://github.com/Jason-XII/cr-memory-reader) |
-| ak1NaN（AK） | [GitHub](https://github.com/ak1NaN) | [腾讯 38.4.2 运行时 Harness](https://github.com/ak1NaN/ClashRoyale-tencent-model-harness)；[Replay Studio](https://github.com/ak1NaN/ClashRoyale-replay-studio) |
+| ak1NaN（AK） | [GitHub](https://github.com/ak1NaN) | [腾讯 38.4.2 运行时 Harness](https://github.com/ak1NaN/ClashRoyale-tencent-model-harness)；[Replay Studio](https://github.com/ak1NaN/replay-studio) |
 | Jaasssoooonnnnn | [GitHub](https://github.com/Jaasssoooonnnnn) | [FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) 原生生命周期、原生画面和进程内快照基线 |
 
 ## 新发现的高价值仓库
