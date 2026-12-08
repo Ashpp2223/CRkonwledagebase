@@ -18,7 +18,7 @@
 | firstlight-cr | [repo](https://github.com/Jaasssoooonnnnn/FirstLight_CR) | P1（部分源码） | [2026-11-13 审查](firstlight-cr-source-2026-11-13.md)；未运行测试 |
 | jason-battle-engine | [repo](https://github.com/Jason-XII/daybreak-cr) | P1（部分源码） | [2026-11-13 审查](jason-daybreak-source-2026-11-13.md)；旧名 clash-royale-battle-engine |
 | jason-simulator | [repo](https://github.com/Jason-XII/clash-royale-simulator) | P1（部分源码） | [2026-11-13 审查](jason-simulator-source-2026-11-13.md)；未运行测试 |
-| replay-studio | [repo](https://github.com/ak1NaN/ClashRoyale-replay-studio) | P1（部分源码） | [2026-11-13 审查](replay-studio-source-2026-11-13.md)；未运行测试 |
+| replay-studio | [repo](https://github.com/ak1NaN/replay-studio) | P1（部分源码） | [2026-11-13 审查](replay-studio-source-2026-11-13.md)；未运行测试 |
 | ashpp-replay | [repo](https://github.com/Ashpp2223/clashroyalereplay) | P1（部分源码） | [2026-11-13 审查](ashpp-replay-source-2026-11-13.md)；未运行测试 |
 | memory-reader | [repo](https://github.com/Jason-XII/cr-memory-reader) | P1（部分源码） | [2026-11-13 源码审查](memory-reader-source-2026-11-13.md)；未运行测试 |
 | tencent-overlay | [repo](https://github.com/ak1NaN/ClashRoyale-tencent-overlay) | P1（部分源码） | [2026-11-13 源码审查](tencent-overlay-source-2026-11-13.md)；未运行测试 |

@@ -23,7 +23,7 @@ projects:
     topics: [cr-battle-simulation, cr-game-mechanics, cr-ai-environment]
   - id: replay-studio
     title: "Clash Royale Replay Studio"
-    repository: https://github.com/ak1NaN/ClashRoyale-replay-studio
+    repository: https://github.com/ak1NaN/replay-studio
     path: projects/replay-studio.md
     verification: author-documented
     license: unknown

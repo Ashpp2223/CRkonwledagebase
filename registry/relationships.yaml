@@ -7,7 +7,7 @@ relationships:
   - from: replay-studio
     to: jason-battle-engine
     type: builds-on
-    evidence: https://github.com/ak1NaN/ClashRoyale-replay-studio
+    evidence: https://github.com/ak1NaN/replay-studio/blob/a12f0b1b88ee31cb7743e75afb80471336bf0c90/README.md
   - from: ashpp-replay
     to: jason-battle-engine
     type: builds-on

@@ -28,7 +28,7 @@
 | [crforge](https://github.com/voonhous/crforge) | Java ECS、JSON 卡牌、ZMQ-Gym 桥接、调试渲染 | 自定义机制、卡牌数据驱动、混合语言训练 | 完整度/数值并不保证原生一致 |
 | [KataCR](https://github.com/wty-yy/KataCR) | 目标检测/OCR、数据生成、视觉感知管线 | 视频回放理解、纯视觉 AI 与标注工具 | 历史视觉版本与模型生态 |
 | [CR Memory Reader](https://github.com/Jason-XII/cr-memory-reader) | 状态与内存研究记录、对象/手牌/圣水映射 | 观测解析、版本变更追踪 | 偏移和结构依赖特定客户端 |
-| [Replay Studio](https://github.com/ak1NaN/ClashRoyale-replay-studio) | HTML 事件解析、逐 tick 预演算与时间轴 | 真人对局审阅、模拟版本对照、分析 UI | 缺原始 RNG/隐藏初手，可能只得相容重建 |
+| [Replay Studio](https://github.com/ak1NaN/replay-studio) | HTML 事件解析、逐 tick 预演算与时间轴 | 真人对局审阅、模拟版本对照、分析 UI | 缺原始 RNG/隐藏初手，可能只得相容重建 |
 | [Ashpp 复盘器](https://github.com/Ashpp2223/clashroyalereplay) | 节点树、原生进程内快照、动作日志续放、摘要校验 | 假设分叉、战术研究、可重复交互实验 | 快照不能跨进程保留；产品内部接口 |
 
 **理由**：这些项目中至少有一个清晰的、可为其他用途组合的技术子系统，而非只是一份成品演示。核心条目的实际接口见 [能力实现矩阵](../registry/implementations.yaml)。

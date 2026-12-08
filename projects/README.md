@@ -7,7 +7,7 @@
 | [FirstLight CR](firstlight-cr.md) | [Jaasssoooonnnnn/FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
 | [Daybreak CR（原 Clash Royale Battle Engine）](jason-battle-engine.md) | [Jason-XII/daybreak-cr](https://github.com/Jason-XII/daybreak-cr) |
 | [Jason Clash Royale Simulator](jason-simulator.md) | [Jason-XII/clash-royale-simulator](https://github.com/Jason-XII/clash-royale-simulator) |
-| [Clash Royale Replay Studio](replay-studio.md) | [ak1NaN/ClashRoyale-replay-studio](https://github.com/ak1NaN/ClashRoyale-replay-studio) |
+| [Clash Royale Replay Studio](replay-studio.md) | [ak1NaN/replay-studio](https://github.com/ak1NaN/replay-studio) |
 | [Clashback](clashback.md) | [ak1NaN/Clashback](https://github.com/ak1NaN/Clashback) |
 | [皇室战争复盘器](ashpp-replay.md) | [Ashpp2223/clashroyalereplay](https://github.com/Ashpp2223/clashroyalereplay) |
 | [CR Memory Reader](memory-reader.md) | [Jason-XII/cr-memory-reader](https://github.com/Jason-XII/cr-memory-reader) |
@@ -181,3 +181,10 @@
 三项无实质技术变化的最近提交：ClashAI [d0bf729](https://github.com/vegetableleaf/ClashAI/commit/d0bf72928e788a69e9b249e945da7d1f4f502501) 仅删除赞助段落；Elixir MCP Collector [69f5cc8](https://github.com/jthingelstad/elixir-mcp-collector/commit/69f5cc8723bfbfab5ab6ff28759e09c669f1e8f5) 与 CR Agent API Docs [36761eb](https://github.com/jthingelstad/cr-agent-api-docs/commit/36761eb9ab83724dfca6df71285b1e635e0ac05c) 最近提交为 CI 依赖升级，未据此改写能力。
 
 未取得提交记录：Clashback、Tencent Overlay、Tencent Model Harness、Clapha Engine（404，不能判断删除或私有）；Replay Studio（查询工具返回异常）。保留已有固定证据，不把不可访问视为停止维护。未逐一查询各分支、Release 或完整提交区间。未运行 validate.py / validate_skills.py；不宣称 CI 通过。项目和关联 ID 均未增删，Hasty-CR 两项历史关联保留原 R1 并标明失效边界。
+
+## 2026-12-08：补查上轮未取得记录的 5 个项目
+
+- [Replay Studio](replay-studio.md)：旧仓库地址重定向至 `ak1NaN/replay-studio`；保留原 Project ID。默认分支最新可见提交 [751be84](https://github.com/ak1NaN/replay-studio/commit/751be84e281e0de6cf14450ff6c54420053d04bb)（11 月 15 日）只修改 README，作者称因 RoyaleAPI 调整停止继续研究此项目。该声明适用于旧 Replay Studio，不能外推至 Clashback。未运行旧预览版。
+- [Clashback](clashback.md)、[Tencent Overlay](tencent-overlay.md)、[Tencent Model Harness](tencent-model-harness.md)、[Clapha Engine](clapha-engine.md)：GitHub 提交接口仍返回 404，公开仓库页也未能读取。未取得新的版本、提交或维护状态证据。保留既有结论；404 本身不能区分改名、删除与权限不足。
+
+补查结果为 1 个取得提交、4 个仍不可核实。未重扫全库，未改变项目计数、能力关联或 R/P 等级。

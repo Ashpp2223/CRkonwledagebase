@@ -17,7 +17,7 @@
 - [FirstLight 安装要求](https://github.com/Jaasssoooonnnnn/FirstLight_CR/blob/3ade158c52bf33de3ffcea600ce380946b7de0d8/docs/getting_started.md#L13-L23)、[快照源码](https://github.com/Jaasssoooonnnnn/FirstLight_CR/blob/3ade158c52bf33de3ffcea600ce380946b7de0d8/native_runner/cr_native_env.py#L2835-L2859)。
 - [Jason README 的分阶段环境](https://github.com/Jason-XII/clash-royale-battle-engine/blob/2b3361954c189a8ea508f3f54cf94a56c2e045fc/README.md#L7-L17)、[clapha build](https://github.com/Jason-XII/clash-royale-battle-engine/blob/2b3361954c189a8ea508f3f54cf94a56c2e045fc/README.md#L69-L74)。
 - [复盘器 README](https://github.com/Ashpp2223/clashroyalereplay/blob/de46d7ea3831a64565140cdb9d4b947f9fe21916/README.md)、[控制器](https://github.com/Ashpp2223/clashroyalereplay/blob/de46d7ea3831a64565140cdb9d4b947f9fe21916/bridge/controller.py#L43-L58)。
-- [Replay Studio README](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/README.md)。
+- [Replay Studio README](https://github.com/ak1NaN/replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/README.md)。
 
 ## 不能跨项目混用的概念
 

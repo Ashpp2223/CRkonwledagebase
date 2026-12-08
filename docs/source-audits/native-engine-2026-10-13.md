@@ -41,7 +41,7 @@
 
 ## 4. Replay Studio：时间轴/重建应用而非公共引擎 SDK
 
-[`app/engine.py` 的 `reset`](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L63-L77) 与 [原生渲染 reset](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L79-L120) 使用事件重建的管理流程；[`set_speed`](https://github.com/ak1NaN/ClashRoyale-replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L123-L126) 支持 0.25、0.5、1、2、4、8、16 倍，**和 FirstLight 原生渲染速度限制不同**。对于精确复现，需另读 README 关于缺失 seed/初手的边界。
+[`app/engine.py` 的 `reset`](https://github.com/ak1NaN/replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L63-L77) 与 [原生渲染 reset](https://github.com/ak1NaN/replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L79-L120) 使用事件重建的管理流程；[`set_speed`](https://github.com/ak1NaN/replay-studio/blob/04d48bdcf2f54cf81dc809e56d9bc08691a167e2/app/engine.py#L123-L126) 支持 0.25、0.5、1、2、4、8、16 倍，**和 FirstLight 原生渲染速度限制不同**。对于精确复现，需另读 README 关于缺失 seed/初手的边界。
 
 ## 5. 结论与未验证问题
 
