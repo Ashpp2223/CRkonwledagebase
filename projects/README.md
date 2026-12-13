@@ -11,6 +11,7 @@
 | [Clashback](clashback.md) | [ak1NaN/Clashback](https://github.com/ak1NaN/Clashback) |
 | [皇室战争复盘器](ashpp-replay.md) | [Ashpp2223/clashroyalereplay](https://github.com/Ashpp2223/clashroyalereplay) |
 | [CR Memory Reader](memory-reader.md) | [Jason-XII/cr-memory-reader](https://github.com/Jason-XII/cr-memory-reader) |
+| [ZClash](zclash.md) | [zwoid/ZClash](https://github.com/zwoid/ZClash) |
 | [Tencent Overlay](tencent-overlay.md) | [ak1NaN/ClashRoyale-tencent-overlay](https://github.com/ak1NaN/ClashRoyale-tencent-overlay) |
 | [Tencent Model Harness](tencent-model-harness.md) | [ak1NaN/ClashRoyale-tencent-model-harness](https://github.com/ak1NaN/ClashRoyale-tencent-model-harness) |
 | [Hasty-CR](hasty-cr.md) | [hastylmao/Hasty-CR](https://github.com/hastylmao/Hasty-CR) |
