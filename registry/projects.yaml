@@ -425,3 +425,11 @@ projects:
     verification: author-documented
     license: unknown
     topics: [cr-ecosystem]
+
+  - id: zclash
+    title: "ZClash"
+    repository: https://github.com/zwoid/ZClash
+    path: projects/zclash.md
+    verification: author-documented
+    license: unknown
+    topics: [cr-runtime-observation]

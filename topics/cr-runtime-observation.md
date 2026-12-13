@@ -4,7 +4,7 @@ title: "运行时游戏状态观测"
 type: topic
 status: investigating
 verification: author-documented
-projects: [memory-reader, tencent-overlay, tencent-model-harness, katacr, clashai-vegetableleaf, build-a-bot, detection-dataset, claude-royale, card-tracker, royale-bot, crownzero, clash-royale-pod]
+projects: [memory-reader, tencent-overlay, tencent-model-harness, katacr, clashai-vegetableleaf, build-a-bot, detection-dataset, claude-royale, card-tracker, royale-bot, crownzero, clash-royale-pod, zclash]
 last_reviewed: null
 ---
 
@@ -17,6 +17,7 @@ last_reviewed: null
 | 项目 | 技术来源 |
 | --- | --- |
 | [CR Memory Reader](../projects/memory-reader.md) | [作者仓库](https://github.com/Jason-XII/cr-memory-reader) |
+| [ZClash](../projects/zclash.md) | 国际服 17.456.261206 的版本限定观测线索；原版游戏库 ABI 未确认 |
 | [Tencent Overlay](../projects/tencent-overlay.md) | [作者仓库](https://github.com/ak1NaN/ClashRoyale-tencent-overlay) |
 | [Tencent Model Harness](../projects/tencent-model-harness.md) | [作者仓库](https://github.com/ak1NaN/ClashRoyale-tencent-model-harness) |
 | [KataCR](../projects/katacr.md) | [作者仓库](https://github.com/wty-yy/KataCR) |

@@ -18,7 +18,7 @@ topics:
   - id: cr-runtime-observation
     title: "运行时游戏状态观测"
     path: topics/cr-runtime-observation.md
-    projects: [memory-reader, tencent-overlay, tencent-model-harness, katacr, clashai-vegetableleaf, build-a-bot, detection-dataset, claude-royale, card-tracker, royale-bot, crownzero, clash-royale-pod]
+    projects: [memory-reader, tencent-overlay, tencent-model-harness, katacr, clashai-vegetableleaf, build-a-bot, detection-dataset, claude-royale, card-tracker, royale-bot, crownzero, clash-royale-pod, zclash]
   - id: cr-assets-data
     title: "资源与数据解析"
     path: topics/cr-assets-data.md
