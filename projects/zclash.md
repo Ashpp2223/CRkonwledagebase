@@ -29,7 +29,7 @@ Windows 对局观测与覆盖层。作者描述它从模拟器中的客户端读
 
 ## 2026-12-13：公开安装包的独立静态核对
 
-对[第三方公开归档](https://brawldownload.com/en/clash-royale/versions/17.456.261206/)标记为 `17.456.261206`（构建 `172612006`）的 ARM64 XAPK 样本，读取 ZIP 目录并校验 `config.arm64_v8a.apk` 的 SHA-256 与归档值一致。分包中 `lib/arm64-v8a/libg.so` 的 ELF 头为 **ELF64 / AArch64**（`e_machine=183`），Build ID 为 `8c800c845efb5dce3103a6024ead97916ee6f784`。该 XAPK 未列出 x86_64 分包。仅鉴定此公开样本；未安装，未核对 ZClash 作者在 LDPlayer 上实际加载的库，也不据此排除其他渠道存在 x86_64 分发。
+对[第三方公开归档](https://brawldownload.com/en/clash-royale/versions/17.456.261206/)标记为 `17.456.261206`（构建 `172612006`）的 ARM64 XAPK 样本，读取 ZIP 目录并校验 `config.arm64_v8a.apk` 的 SHA-256 与归档值一致。分包中 `lib/arm64-v8a/libg.so` 的 ELF 头为 **ELF64 / AArch64**（`e_machine=183`），Build ID 为 `8c800c845efb5dce3103a6024ead97916ee6f784`。同一归档的 `armeabi-v7a` 分包 SHA-256 亦核对一致，其中 `libg.so` 为 **ELF32 / ARM**（`e_machine=40`）。两个 XAPK 的目录均未列出 x86_64 分包。仅鉴定这两个公开样本；未安装，未核对 ZClash 作者在 LDPlayer 上实际加载的库，也不据此排除其他渠道存在 x86_64 分发。
 
 ## 许可与归类
 
