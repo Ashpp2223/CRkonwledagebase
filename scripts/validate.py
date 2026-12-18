@@ -86,8 +86,11 @@ reverse_findings = read_yaml("registry/reverse-findings.yaml", "findings")
 for pid, row in projects.items():
     path = row.get("path", "")
     meta = frontmatter(path, pid, "project")
-    if not str(row.get("repository", "")).startswith("https://github.com/"):
-        bad(pid, "missing GitHub repository")
+    upstream = str(row.get("repository", ""))
+    if not upstream.startswith("https://github.com/") and not re.fullmatch(
+        r"https://huggingface\.co/[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*", upstream
+    ):
+        bad(pid, "expected a GitHub repository or a Hugging Face model repository")
     if row.get("verification") not in EVIDENCE:
         bad(pid, f"invalid verification {row.get('verification')}")
     if meta:

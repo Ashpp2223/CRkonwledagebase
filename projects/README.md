@@ -5,6 +5,7 @@
 | 项目 | 上游 |
 | --- | --- |
 | [FirstLight CR](firstlight-cr.md) | [Jaasssoooonnnnn/FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
+| [GolemSmash](golemsmash.md) | [willyy5/GolemSmash（Hugging Face）](https://huggingface.co/willyy5/GolemSmash) |
 | [Daybreak CR（原 Clash Royale Battle Engine）](jason-battle-engine.md) | [Jason-XII/daybreak-cr](https://github.com/Jason-XII/daybreak-cr) |
 | [Jason Clash Royale Simulator](jason-simulator.md) | [Jason-XII/clash-royale-simulator](https://github.com/Jason-XII/clash-royale-simulator) |
 | [Clash Royale Replay Studio](replay-studio.md) | [ak1NaN/ClashRoyale-replay-studio](https://github.com/ak1NaN/ClashRoyale-replay-studio) |
