@@ -4,7 +4,7 @@ title: "AI 训练环境与决策"
 type: topic
 status: investigating
 verification: author-documented
-projects: [firstlight-cr, jason-battle-engine, royalefish, jason-simulator, tencent-model-harness, hasty-cr, royalegym, royalesim, crforge, katacr, itzik-clashenv, clashai-vegetableleaf, crsim-agent-larkindaniel, build-a-bot, detection-dataset, claude-royale, native-sandbox-imax9d, r0-elite-imax9d, clapha-engine, longling-simulator, royale-bot, royale-learn, royale-imitate, crownzero, cr-dataset-browser, royaleapi-replay-dataset]
+projects: [firstlight-cr, jason-battle-engine, royalefish, jason-simulator, tencent-model-harness, hasty-cr, royalegym, royalesim, crforge, katacr, itzik-clashenv, clashai-vegetableleaf, crsim-agent-larkindaniel, build-a-bot, detection-dataset, claude-royale, native-sandbox-imax9d, r0-elite-imax9d, clapha-engine, longling-simulator, royale-bot, royale-learn, royale-imitate, crownzero, cr-dataset-browser, royaleapi-replay-dataset, golemsmash]
 last_reviewed: null
 ---
 
@@ -24,6 +24,7 @@ last_reviewed: null
 | [RoyaleGym](../projects/royalegym.md) | [作者仓库](https://github.com/RoyaleGym/RoyaleGym) |
 | [RoyaleSim](../projects/royalesim.md) | [作者仓库](https://github.com/RoyaleGym/RoyaleSim) |
 | [crforge](../projects/crforge.md) | [作者仓库](https://github.com/voonhous/crforge) |
+| [GolemSmash](../projects/golemsmash.md) | crforge 上训练的 ONNX 策略，可作离线对练基线；[模型仓库](https://huggingface.co/willyy5/GolemSmash) |
 | [KataCR](../projects/katacr.md) | [作者仓库](https://github.com/wty-yy/KataCR) |
 
 ## 研究边界与差异
