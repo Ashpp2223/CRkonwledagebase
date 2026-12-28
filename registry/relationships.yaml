@@ -62,3 +62,8 @@ relationships:
     to: royale-learn
     type: deploys-models-from
     evidence: https://github.com/RoyaleGym/RoyaleBot/blob/a2ff261d7323b64fe78455c9c50a06cc4846ca5e/README.md
+
+  - from: golemsmash
+    to: crforge
+    type: trains-on
+    evidence: https://huggingface.co/willyy5/GolemSmash/blob/d7f3ee9b74d4427a239cc1ce22daa104c1c8dd4e/README.md

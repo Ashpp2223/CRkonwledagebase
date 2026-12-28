@@ -425,3 +425,11 @@ projects:
     verification: author-documented
     license: unknown
     topics: [cr-ecosystem]
+
+  - id: golemsmash
+    title: "GolemSmash"
+    repository: https://huggingface.co/willyy5/GolemSmash
+    path: projects/golemsmash.md
+    verification: source-inspected
+    license: MIT
+    topics: [cr-ai-environment]

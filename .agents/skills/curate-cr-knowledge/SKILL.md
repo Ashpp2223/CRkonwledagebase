@@ -15,7 +15,7 @@ description: "Maintain this Clash Royale knowledge base when adding or updating 
 
 ## 按实体更新
 
-- **Project**：一个上游 GitHub 仓库一个稳定 ID；新增 `projects/<id>.md` 和 `registry/projects.yaml`，核对仓库与许可证。若属于 Topic，则同步登记 `registry/topics.yaml` 和 Topic front matter 双向关系。
+- **Project**：一个上游仓库一个稳定 ID（GitHub 或 Hugging Face 模型仓库）；新增 `projects/<id>.md` 和 `registry/projects.yaml`，核对仓库与许可证。若属于 Topic，则同步登记 `registry/topics.yaml` 和 Topic front matter 双向关系。
 - **Capability**：面向用户意图，不面向作者；新增 `capabilities/<id>/README.md` 和 `registry/capabilities.yaml`，说明输入/输出语义、限制、验收条件和下游用途。仅在出现与已有能力不同的需求边界时新增。
 - **Implementation**：在 `registry/implementations.yaml` 添加唯一 `<capability>--<project>`，记录 `claim`、`limits`、`evidence`、`reuse_level`、`verification`、`integration`；将重要新增候选同步写入相应能力卡，避免机器索引与人类入口断裂。
 - **Topic**：以问题/原理比较技术路线；保持 `projects` 的双向索引一致，不将作者 README 大段复制到 Topic 中。
