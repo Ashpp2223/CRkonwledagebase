@@ -7,7 +7,7 @@ verification: author-documented
 repository: https://github.com/voonhous/crforge
 topics: [cr-battle-simulation, cr-game-mechanics, cr-ai-environment]
 maintainers: []
-last_reviewed: "2026-11-10"
+last_reviewed: "2026-12-28"
 license: Apache-2.0
 ---
 
@@ -60,3 +60,15 @@ Java 21 独立战斗模拟器：核心将一局拆为每 50 ms 一个整数 Tick
 - [12 月 5 日 #946](https://github.com/voonhous/crforge/commit/81c05ce30c02180c3a03234ce6f77a3ea40e15cd)：coverage.lock 固定 36fbfb3e2602aa767fc0d81bdec7850fc0d50b4f。作者报告核心 7ca718a4 在 17.456.261209 的 59,029 场覆盖样本中完成匹配 59,024 场（约 99.99%），5 场差异、0 拒绝；另有 17.456.261206 的 51,115 场语料。核对了 coverage.lock 与 conformance 文档 diff。
 
 覆盖成绩仅指指定版本、样本和追踪判据，不代表全状态或所有机制的绝对一致性。未下载数据或运行 Gradle，不扩展原 R2 范围。
+
+## 2026-12-28 复查：17.456.261213、战斗归因及观察协议 v5
+
+固定主线提交 [`4a85f5b20a3139c0780223dd5b324fd1cf25aff9`](https://github.com/voonhous/crforge/tree/4a85f5b20a3139c0780223dd5b324fd1cf25aff9)。[数据锁](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/crforge-data.lock) 固定 `b624dd92f205ed5783fe2a82d99f7c67089894cf`，工作数据 `17.456.261213`、兼容 `17.456.261212/261213`；[覆盖锁](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/coverage.lock) 固定 `8575c855be7d23a2e69661a3c478335515581a9a`。逐条统计固定期望文件：[261212](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/conformance/reference-expectations/17.456.261212.json) 1,310 条、[261213](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/conformance/reference-expectations/17.456.261213.json) 1,384 条，均标记 diagnostic_match；这是期望文件统计，非独立重跑的匹配率。
+
+- [#1012–1029 战斗统计说明](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/docs/combat-stats.md)：`CombatObserver` 记录每次命中/死亡，`CombatStats` 可按对象、阵营和名称、单次出牌及卡牌归因；实际 HP 损失排除溢出伤害，护盾单列，自然到期不计击杀，衍生召唤按来源出牌归因。统计依据命中时的归属，后续阵营改变不会追溯改写。对记谱器的单牌贡献与事件日志尤其有价值。
+- [#1033](https://github.com/voonhous/crforge/commit/42266ec7c7b1c93ddab29d96508f6b9c7f17715f)：追踪投射物目标离场后固定最后位置时，使用含被抬升量的实际高度，而不是基础高度，避免蛮王拉起后死亡的目标让投射物错误进入武僧反射。作者增加两套数据的回归场景。
+- [#1036](https://github.com/voonhous/crforge/commit/e9afd4feaaaec16bccfa68203949b5fad27f4e7c) / [环境契约](https://github.com/voonhous/crforge/blob/4a85f5b20a3139c0780223dd5b324fd1cf25aff9/docs/environment.md)：观测 Schema 5、field registry 1.2，保留 v4 布局但开局未知卡序填 `-1`。开局只知下一张卡，首次补牌后可知已打出卡的队尾位置，第二次补牌后队列完全可推知；原 v4 暴露隐藏洗牌顺序。新版检查拒绝保存的 v4 模型导出，字段形状相同不等于语义兼容；不得只改版本号蒙混通过。
+- [#1031](https://github.com/voonhous/crforge/commit/4a85f5b20a3139c0780223dd5b324fd1cf25aff9)：模型有 `memory_in/out` 时按座位维护跨决策记忆，新对局清零；非原生战斗快照。
+- [#1034](https://github.com/voonhous/crforge/commit/fd9f61f40bb92a711b9bdc7a203a1aec6c90aba8)：将表解析和重复候选查询缓存化，空闲命令扫描短路。作者报告 674 场 261213 对局观测不变、回放步进吞吐量从 108,832 到 116,644 steps/s（+7.2%），未独立跑基准。
+
+本轮核对发布提交、固定文档、锁和期望条目，未运行 Java 或原生战斗，不扩大原复用 R2 的审计作用域。

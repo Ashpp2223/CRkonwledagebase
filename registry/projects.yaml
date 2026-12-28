@@ -204,6 +204,13 @@ projects:
     verification: author-documented
     license: Apache-2.0
     topics: [cr-native-engine, cr-replay-state]
+  - id: fl-royale-ios
+    title: "FL Royale iOS"
+    repository: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS
+    path: projects/fl-royale-ios.md
+    verification: source-inspected
+    license: LicenseRef-MITNC-1.0
+    topics: [cr-native-engine, cr-replay-state]
   - id: royaleapi-downloader-imax9d
     title: "RoyaleAPI Downloader"
     repository: https://github.com/IMAX9D/royaleapi-downloader

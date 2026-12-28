@@ -836,3 +836,46 @@ implementations:
     claim: "RoyaleAPI HTML 命令解析、起手与 RNG 估计、原生再模拟与渲染回放"
     limits: "HTML 缺失隐藏状态，塔血/出牌对齐不能证明逐帧一致"
     evidence: https://github.com/ak1NaN/Clashback/blob/45c1f26b942ae1d706f2004791e73013e4330099/neo_replay/native_worker.py
+
+  - id: battle-control--fl-royale-ios
+    capability: battle-control
+    project: fl-royale-ios
+    reuse_level: R2
+    verification: source-inspected
+    integration: unverified
+    claim: "C++ 独立 World 从原生回放建局，单 Tick 推进、接管和动作回执"
+    limits: "同一引擎/资源和引擎线程，Apple 平台，旧 Null's 15.535.13；未中台运行"
+    evidence: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS/blob/f0a83cbf423ce58305c9a6b09396562366326a3a/src/probe/src/probe_simulation.inc
+    reviewed_commit: f0a83cbf423ce58305c9a6b09396562366326a3a
+    audit_path: docs/source-audits/fl-royale-ios-world-2026-12-28.md
+  - id: snapshot-recovery--fl-royale-ios
+    capability: snapshot-recovery
+    project: fl-royale-ios
+    reuse_level: R2
+    verification: source-inspected
+    integration: unverified
+    claim: "保存原生字节、Tick 和预加载阵营；恢复或分叉至新的独立 World"
+    limits: "当前运行引擎/内容；借用 manager 必须在暂停步进边界；跨进程持久化未知"
+    evidence: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS/blob/f0a83cbf423ce58305c9a6b09396562366326a3a/src/probe/src/probe_simulation.inc
+    reviewed_commit: f0a83cbf423ce58305c9a6b09396562366326a3a
+    audit_path: docs/source-audits/fl-royale-ios-world-2026-12-28.md
+  - id: replay-reconstruction--fl-royale-ios
+    capability: replay-reconstruction
+    project: fl-royale-ios
+    reuse_level: R2
+    verification: source-inspected
+    integration: unverified
+    claim: "原生回放检查点之间由私有副本推进至目标 Tick 并交给选择器，支持接管分支"
+    limits: "需要原生回放/匹配资源，不保证任意外部动作日志重建或跨构建运行"
+    evidence: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS/blob/f0a83cbf423ce58305c9a6b09396562366326a3a/src/probe/src/probe_replay_seek.inc
+    reviewed_commit: f0a83cbf423ce58305c9a6b09396562366326a3a
+    audit_path: docs/source-audits/fl-royale-ios-world-2026-12-28.md
+  - id: state-observation--fl-royale-ios
+    capability: state-observation
+    project: fl-royale-ios
+    reuse_level: R1
+    verification: source-inspected
+    integration: unverified
+    claim: "World 当前 Tick 原子观测及按消费方游标读取出牌记录"
+    limits: "过滤前的私有观测；全部字段和 FAIR 语义未审计；恢复后重置游标"
+    evidence: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS/blob/f0a83cbf423ce58305c9a6b09396562366326a3a/src/probe/src/probe_simulation.h

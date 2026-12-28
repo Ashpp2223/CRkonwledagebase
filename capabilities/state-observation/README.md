@@ -55,3 +55,7 @@ last_reviewed: null
 | [BuildABot](../../projects/build-a-bot.md) | 截图识别后生成手牌/单位结构化数据；R1 |
 
 [技术组合地图](../../landscape/composition-patterns.md) · [高价值项目调查](../../landscape/2026-10-13-landscape.md)
+
+## 2026-12-28：FL Royale iOS
+
+[FL Royale iOS](../../projects/fl-royale-ios.md)：World 提供当前 Tick 的原子观测及独立出牌日志游标；R1，座位过滤前的私有数据，不等于公平观测。 [固定源码审计](../../docs/source-audits/fl-royale-ios-world-2026-12-28.md)。
