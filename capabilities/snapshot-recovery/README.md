@@ -53,3 +53,7 @@ Ashpp 的复盘控制器还明确处理了快照**之外**的调度队列，恢�
 ## 2026-11-10：新版 libg 原生快照（Clashback）
 
 [Clashback](../../projects/clashback.md) 的 [NativeSnapshotStream](https://github.com/ak1NaN/Clashback/blob/45c1f26b942ae1d706f2004791e73013e4330099/neo_replay/native_snapshots.py) 封装 `battle_snapshot_encode/load` 和原版观战恢复，在构建 `160402020` 与 `160635001` 上实现逐 Tick 的磁盘快照/回放跳转。恢复时校验同一有效战斗与版本 SHA；应用尚未证明能跨进程任意克隆状态，不能不经测量就用于并行树搜索。已就该快照编解码和原生恢复链完成 [R2/source-inspected 专项源码审计](../../docs/source-audits/clashback-160635001-2026-11-10.md)；没有中台独立运行或跨进程分支验收。
+
+## 2026-12-28：FL Royale iOS
+
+[FL Royale iOS](../../projects/fl-royale-ios.md)：快照包含 Tick、原生字节及预加载阵营，可恢复为独立 World；R2 限同一运行引擎和匹配内容，跨进程持久化未确认。作者的 735 个检查点续跑比较是报告值。 [固定源码审计](../../docs/source-audits/fl-royale-ios-world-2026-12-28.md)。

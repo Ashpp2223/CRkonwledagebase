@@ -7,7 +7,7 @@ verification: author-documented
 repository: https://github.com/RoyaleGym/RoyaleGym
 topics: [cr-battle-simulation, cr-ai-environment]
 maintainers: []
-last_reviewed: "2026-11-10"
+last_reviewed: "2026-12-28"
 license: MIT
 ---
 
@@ -70,3 +70,9 @@ Python 侧智能体接口，README 提供与底层 RoyaleSim 共同使用的对�
 ## 2026-12-07 复查：17.456 观察词表迁移
 
 [12 月 5 日固定提交](https://github.com/RoyaleGym/RoyaleGym/commit/e9cb33684ee325e330b7ebd26115b3f6ac19d389) 的 CHANGELOG、obs.py 和 test_unit_ids.py diff 表明：RoyaleSim 0.1.67 在 17.456 表增加两种觉醒樵夫单位，造成未固定的后续 unit ID 顺移；buff 分组也变化。旧 unit_names/buff_names pin 被拒绝，需追加新名字；固定 pin 原有 ID 不移动，但普通 Rage 的观测语义改变。旧版快照四张表均不兼容，不能仅凭观测 shape 相等复用模型。另有 [狂暴/减速效果族修订](https://github.com/RoyaleGym/RoyaleGym/commit/99664a082c51174284f1d6426eec89aecd869b63)，包括觉醒野蛮人狂暴和英雄冰法叠加减速。应固定环境、词表、buff ID、观测摘要与模型契约。未运行测试，维持 R1。
+
+## 2026-12-28 复查：17.456 规则说明及未读取字段的声明
+
+固定 [12 月 27 日提交](https://github.com/RoyaleGym/RoyaleGym/commit/b4db9d1dd652754e8fcd71108dc99c93b0581a0b) 记录 RoyaleSim 0.1.76 的五项机制校准，另 [12 月 25 日](https://github.com/RoyaleGym/RoyaleGym/commit/25d5ddab4fe6f1d1bba264d7c7d8ad885b9194d3) 同步 0.1.74/0.1.75 的 22 项规则变化说明。环境层不因此等同原生引擎；具体规则见 [RoyaleSim](royalesim.md)。
+
+[12 月 18 日协议变更](https://github.com/RoyaleGym/RoyaleGym/commit/2754d46147b522b49176aa96d7ad9dcec8db39d3) 增加未读取字段的显式声明：流/录像头部 `unread_fields` 与 `unread_fields_by`，`check_unread_fields()` 拒绝未知行类型、字段和重复项，`NOT_SAID` 只列不会与有效值混淆的哨兵。未读取字段可以保留默认值，但必须看声明，不能把 0 眩晕、空 buff 或未终局当作未知；扩展行的未提供值用 None。对接记谱器/观测转换时可明确标记字段缺口，避免伪造完整状态。核对提交 diff，未独立运行测试。

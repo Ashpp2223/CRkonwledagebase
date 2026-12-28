@@ -7,7 +7,7 @@ verification: author-documented
 repository: https://github.com/jthingelstad/elixir-mcp
 topics: [cr-assets-data]
 maintainers: []
-last_reviewed: null
+last_reviewed: "2026-12-28"
 license: unknown
 ---
 
@@ -32,3 +32,7 @@ license: unknown
 ## 2026-12-07 复查：历史聚合的时间边界
 
 [12 月 6 日提交](https://github.com/jthingelstad/elixir-mcp/commit/bc90a8b086d5daf6b89ecc47851ca8ae78990f90) 修正年度回顾中部落战周的计入条件：当前进行中的战周不能只凭开始时间计入，需已结束、被观测为完成或存在该部落更晚一周。该记录适用于历史聚合，不提供战斗 Tick 状态。仅核对提交说明，待源码/运行验证。
+
+## 2026-12-28 复查：历史采集的并发写入
+
+[固定提交](https://github.com/jthingelstad/elixir-mcp/commit/b82eb26a3b32b01f76ed84fb0142be495b82b9bd) 对批量玩家、竞技场和部落数据写入使用统一键序、避免无变化行的写锁；部落竞赛对手徽章一次聚合更新，减少交叉占锁和重复写。作者说明此前有徽章写入死锁，相关路径经排查修正；未在生产数据库复现实测。价值为历史采集稳定性，不提供原生战斗状态。

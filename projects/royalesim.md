@@ -7,7 +7,7 @@ verification: author-documented
 repository: https://github.com/RoyaleGym/RoyaleSim
 topics: [cr-battle-simulation, cr-ai-environment, cr-game-mechanics]
 maintainers: []
-last_reviewed: "2026-11-10"
+last_reviewed: "2026-12-28"
 license: MIT
 ---
 
@@ -78,3 +78,13 @@ Rust 独立战斗引擎；README 描述整数 Tick 仿真及 Python 调用（Bat
 - [武僧击退规则](https://github.com/RoyaleGym/RoyaleSim/commit/360577b173089067ce4d968238b14e166301e312)：16.635/17.456 的 ShieldBoostMonk buff 阻止普通击退，PushbackAll 可绕过；觉醒攻城槌保留伤害但不推动反射中的武僧。15.535/16.402 原始表也有该标志，提交中的旧生成表未更新，模拟仍存在偏差。该规则为表推导与测试，非原生轨迹实测。
 
 本次核查发布日志及指定 diff，未运行测试，不改变既有 R2 审计范围。
+
+## 2026-12-28 复查：0.1.74–0.1.76，17.456 规则校准与快照提速
+
+[0.1.76 发布](https://github.com/RoyaleGym/RoyaleSim/releases/tag/v0.1.76)（12 月 28 日）固定 [`55e3173ee015f8f2bd6b4578257149bd95a13cb5`](https://github.com/RoyaleGym/RoyaleSim/tree/55e3173ee015f8f2bd6b4578257149bd95a13cb5)，[CHANGELOG](https://github.com/RoyaleGym/RoyaleSim/blob/55e3173ee015f8f2bd6b4578257149bd95a13cb5/CHANGELOG.md)。
+
+- [指纹缓存提交](https://github.com/RoyaleGym/RoyaleSim/commit/1ffbbd4ac1dc8cca28320ac8ef558a610a2d0def)：每张 `CardDb` 首次计算卡表指纹后缓存，克隆后的表指纹重新计算，Debug 构建检查原地修改是否导致旧摘要；作者报告同一 17.456 场景保存 3.4→0.14 ms、恢复 4.0→0.5 ms，快照字节相同。该优化不证明 0.1.75 与 0.1.76 任意内容/规则可互相读档。
+- 0.1.74–0.1.75：作者依据录制的 17.456 轨迹校准跳跃期间击退、幽灵重隐、觉醒骷髅军团消亡、地面英雄技能停顿时清除旧路径终点、英雄女武神链结束后保留旧路径、渔夫拉建筑时的碰撞及冲刺重定向等。规则按客户端分支而非覆盖 16.635 历史逻辑。另有 `HELD_FIRST_TICK_ROUTE` 仅为候选覆盖项，默认未启用。
+- 0.1.76：觉醒攻城槌自身反冲位移也积累冲锋（作者对照 3/3）；冲刺蓄力中新目标若超出冲刺距离+1000 内部单位+目标半径则结束蓄力；觉醒电塔需潜地至少 8 Tick 才在出土时产生震荡（17/17）；觉醒樵夫幽灵按身体判定狂暴覆盖并在最后有效脉冲后 20 Tick 消失（6/6）；英雄投石巨人的近距围攻弹起始点不再按近目标截断（16/16）。见固定变更日志，样本数与逻辑适用域来自作者报告。
+
+仍是 Rust 自建战斗仿真器；这些规则只覆盖作者指定的两套 17.456 表。固定引擎版本、实际卡表、规则覆盖参数与快照格式，按 Tick 复核接入后的分支；本次仅检查源码差异和作者发布记录，未执行基准或提升复用评级。

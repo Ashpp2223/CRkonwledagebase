@@ -68,3 +68,7 @@ last_reviewed: null
 
 
 2026-11-10 上游维护状态：[Replay Studio](../../projects/replay-studio.md) 的后续开发迁至 [Clashback](../../projects/clashback.md)；旧仓库 `15.535.13` HTML→原生画面复原仍属历史方案，不推断与新版 `160635001` 直接兼容。
+
+## 2026-12-28：FL Royale iOS
+
+[FL Royale iOS](../../projects/fl-royale-ios.md)：由私有 World 从不晚于目标的原生检查点推进到精确 Tick，接管时清理对应阵营未提交动作；R2 限检查点跳转与分支接口，不等同于任意 HTML/事件日志恢复。 [固定源码审计](../../docs/source-audits/fl-royale-ios-world-2026-12-28.md)。

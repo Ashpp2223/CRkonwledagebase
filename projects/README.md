@@ -4,6 +4,7 @@
 
 | 项目 | 上游 |
 | --- | --- |
+| [FL Royale iOS](fl-royale-ios.md) | [Eric-GoodBoy-Tech/FL-Royale-iOS](https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS) |
 | [FirstLight CR](firstlight-cr.md) | [Jaasssoooonnnnn/FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) |
 | [Daybreak CR（原 Clash Royale Battle Engine）](jason-battle-engine.md) | [Jason-XII/daybreak-cr](https://github.com/Jason-XII/daybreak-cr) |
 | [Jason Clash Royale Simulator](jason-simulator.md) | [Jason-XII/clash-royale-simulator](https://github.com/Jason-XII/clash-royale-simulator) |

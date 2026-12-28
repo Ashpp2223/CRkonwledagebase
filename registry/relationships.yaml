@@ -32,6 +32,10 @@ relationships:
     to: firstlight-cr
     type: builds-on
     evidence: https://github.com/Jaasssoooonnnnn/FL-Royale/blob/cf16ef1759f465d74f1797c5e92fe3d939bbb4fc/README.md
+  - from: fl-royale-ios
+    to: fl-royale
+    type: derives-from
+    evidence: https://github.com/Eric-GoodBoy-Tech/FL-Royale-iOS/blob/f0a83cbf423ce58305c9a6b09396562366326a3a/README.md
   - from: clashai-vegetableleaf
     to: native-sandbox-imax9d
     type: engine-uses

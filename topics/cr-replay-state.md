@@ -4,8 +4,8 @@ title: "回放、快照与状态恢复"
 type: topic
 status: investigating
 verification: author-documented
-projects: [firstlight-cr, jason-battle-engine, replay-studio, ashpp-replay, clashai-vegetableleaf, fl-royale, royaleapi-downloader-imax9d, cr-collector-arron, royale-viser, clashback, clash-royale-pod, cr-dataset-browser, royaleapi-replay-dataset]
-last_reviewed: "2026-11-10"
+projects: [firstlight-cr, jason-battle-engine, replay-studio, ashpp-replay, clashai-vegetableleaf, fl-royale, fl-royale-ios, royaleapi-downloader-imax9d, cr-collector-arron, royale-viser, clashback, clash-royale-pod, cr-dataset-browser, royaleapi-replay-dataset]
+last_reviewed: "2026-12-28"
 ---
 
 # 回放、快照与状态恢复
@@ -50,3 +50,7 @@ last_reviewed: "2026-11-10"
 ## 2026-11-10：Clashback 新版原生快照
 
 [Clashback](../projects/clashback.md) 使用 `NativeSnapshotStream` 在版本锁定的 `libg.so` 上序列化并恢复战斗状态（支持 `160402020`、`160635001`），由程序按 Tick 写入磁盘缓存实现回放跳转；快照带原生建局、命令队列和版本摘要约束。目前属于具体回放内的还原实现，未证明可作为任意多分支、跨进程状态克隆 SDK。
+
+## 2026-12-28：独立 World 与检查点间的精确跳转
+
+[FL Royale iOS](../projects/fl-royale-ios.md) 的 World 保存原生状态字节及预加载阵营，恢复至独立实例后可接管、清理未提交命令、注入分支动作；原回放检查点之间可临时重演至目标 Tick。作者报告快照续跑一致性，但跨进程持久化仍待验证。
